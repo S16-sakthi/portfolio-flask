@@ -63,4 +63,4 @@ A responsive personal portfolio website with a contact form.
 
 ## Author
 
-Sakthivel
+Sakthivelu N
