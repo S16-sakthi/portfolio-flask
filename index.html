@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Sakthivelu N</h1>
+
+<h3>Python Developer Intern</h3>
+
+<p>
+I am passionate about Python programming, Flask development and Web Development.
+I enjoy building real-world applications and continuously improving my programming skills.
+</p>
+
+<hr>
+
+<h2>Skills</h2>
+
+<ul>
+<li>Python</li>
+<li>Flask</li>
+<li>HTML</li>
+<li>CSS</li>
+<li>Git & GitHub</li>
+</ul>
+
+<hr>
+
+<h2>Contact Me</h2>
+
+<form method="POST">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Your Email" required>
+
+<textarea name="message" placeholder="Your Message" required></textarea>
+
+<button type="submit">Send</button>
+
+</form>
+
+{% if message %}
+<p class="success">{{ message }}</p>
+{% endif %}
+
+</div>
+
+</body>
+</html>
